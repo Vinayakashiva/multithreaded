@@ -1,0 +1,37 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# Generated test datasets and temporary benchmark artifacts
+testdata/
+tmp/
+*.tmp
+
+# Profiling outputs
+perf.data
+perf.data.old
+callgrind.out.*
+massif.out.*
+gmon.out
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
